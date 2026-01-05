@@ -1,0 +1,437 @@
+/* リセット */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:  'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* コンテナ（中央寄せ用） */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ヘッダー */
+.header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 20px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav {
+    display: flex;
+    gap: 30px;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: opacity 0.3s;
+}
+
+.nav a:hover {
+    opacity: 0.8;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 150px 0 100px; /* 上部にヘッダー分の余白 */
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero-title {
+    font-size: 48px;
+    margin-bottom: 20px;
+    animation: fadeInUp 1s ease-out;
+}
+
+.hero-subtitle {
+    font-size: 24px;
+    margin-bottom: 20px;
+    opacity: 0.9;
+}
+
+.hero-description {
+    font-size: 18px;
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 15px 40px;
+    background: white;
+    color: #667eea;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: trasform 0.3s;
+}
+
+.hero-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* アニメーション */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* About Section */
+.about {
+    padding: 80px 0;
+    background: white; 
+}
+
+.section-title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 60px;
+    color: #667eea;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: #667eea;
+    margin: 20px auto 0;
+}
+
+.about-content {
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+.about-image img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h3 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.about-text p {
+    margin-bottom: 15px;
+    color: #666;
+    line-height: 1.8;
+}
+
+.about-list {
+    list-style: none;
+    margin: 20px;
+}
+
+.about-list li {
+    padding: 10px 0;
+    font-size: 18px;
+}
+
+.skills {
+    padding: 80px 0;
+    background: #f9f9f9;
+}
+
+.skills-grid {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.skill-card {
+    flex: 1;
+    max-width: 350px;
+    background: white;
+    padding: 40px 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.8);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.skill-icon {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.skill-card h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.skill-card p {
+    color: #666;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.skill-level {
+    width: 100%;
+    height: 8px;
+    background: #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.skill-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    border-radius: 10px;
+    transition: width 1s ease-out;
+}
+
+/* Goals Section */
+.goals {
+    padding: 80px 0;
+    background: white;
+}
+
+.goals-content {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+
+.goal-item {
+    flex: 1;
+    max-width: 350px;
+    padding: 30px;
+    background: #f9f9f9;
+    border-radius: 10px;
+    border-left: 5px solid #667eea;
+}
+
+.goal-item h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.goal-item p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Footer */
+.footer {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 60px 0 30px;
+    text-align: center;
+}
+
+.contact-info {
+    margin-bottom: 30px;
+}
+
+.contact-info p {
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.social-links {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.social-links a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 30px;
+    border: 2px solid white;
+    border-radius: 25px;
+    transition: all 0.3s;
+}
+
+.social-links a:hover {
+    background: white;
+    color: #667eea;
+}
+
+.copyright {
+    margin-top: 30px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+/* PC（デフォルト） */
+   .container {
+       width: 1200px;
+   }
+   
+   /* タブレット（768px以下） */
+   @media (max-width: 768px) {
+       .container {
+           width: 100%;
+       }
+   }
+   
+   /* スマホ（480px以下） */
+   @media (max-width: 480px) {
+       .container {
+           width: 100%;
+           padding: 0 10px;
+       }
+   }
+
+   /* ========== レスポンシブ対応 ========== */
+
+/* タブレット（768px以下） */
+@media (max-width: 768px) {
+    /* ヘッダー */
+    .header-content {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    /* Hero */
+    .hero {
+        padding: 120px 0 60px;
+    }
+    
+    .hero-title {
+        font-size: 36px;
+    }
+    
+    .hero-subtitle {
+        font-size: 20px;
+    }
+    
+    /* About */
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .about-image img {
+        width: 200px;
+        height: 200px;
+    }
+    
+    /* Skills */
+    .skills-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    /* Goals */
+    .goals-content {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* スマートフォン（480px以下） */
+@media (max-width: 480px) {
+    /* Hero */
+    .hero-title {
+        font-size: 28px;
+    }
+    
+    .hero-subtitle {
+        font-size: 18px;
+    }
+    
+    .hero-description {
+        font-size: 16px;
+    }
+    
+    .hero-button {
+        padding: 12px 30px;
+        font-size: 14px;
+    }
+    
+    /* Section Title */
+    .section-title {
+        font-size: 28px;
+    }
+    
+    /* About */
+    .about {
+        padding: 60px 0;
+    }
+    
+    .about-text h3 {
+        font-size: 22px;
+    }
+    
+    /* Skills */
+    .skill-card {
+        max-width: 100%;
+    }
+    
+    /* Goals */
+    .goal-item {
+        max-width: 100%;
+    }
+    
+    /* Social Links */
+    .social-links {
+        flex-direction: column;
+    }
+}
+
+html {
+       scroll-behavior: smooth;
+   }
+
+   
